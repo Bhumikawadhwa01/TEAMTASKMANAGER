@@ -1,7 +1,7 @@
 {
   "name": "team-task-manager",
   "version": "1.0.0",
-  "description": "Full-stack team task manager with authentication, projects, task tracking, dashboard, and role-based access control.",
+  "description": "Bhumika Wadhwa's full-stack Team Task Manager with authentication, project workflows, task tracking, dashboards, and role-based access control.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -13,7 +13,7 @@
     "rest-api",
     "railway"
   ],
-  "author": "",
+  "author": "Bhumika Wadhwa",
   "license": "MIT",
   "engines": {
     "node": ">=18"

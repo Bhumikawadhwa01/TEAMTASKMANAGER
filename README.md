@@ -1,6 +1,8 @@
 # Team Task Manager
 
-Full-stack web app for creating projects, assigning tasks, tracking status and overdue work, and enforcing role-based access control.
+Full-stack assignment project by **Bhumika Wadhwa** for creating projects, assigning tasks, tracking status and overdue work, and enforcing role-based access control.
+
+This is a custom implementation built with Node.js REST APIs, a lightweight JSON document database, and a responsive vanilla HTML/CSS/JavaScript frontend.
 
 ## Features
 
@@ -12,6 +14,15 @@ Full-stack web app for creating projects, assigning tasks, tracking status and o
 - Member status updates for assigned tasks
 - Dashboard totals for projects, tasks, completed tasks, overdue tasks, and status counts
 - REST APIs backed by a document-style JSON database in `data/db.json`
+
+## Original Implementation Notes
+
+- Backend is implemented directly with Node's `http`, `fs`, `crypto`, and `url` modules.
+- Authentication uses salted PBKDF2 password hashing and signed bearer tokens.
+- Role-based access control is enforced at API level for admin-only project/task management.
+- Members can only view assigned tasks and update their own task statuses.
+- The frontend is hand-written without copied templates or UI frameworks.
+- Railway support is included through `process.env.PORT` and optional persistent volume storage.
 
 ## Run Locally
 
